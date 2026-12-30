@@ -1,5 +1,5 @@
 // Simpan app dalam telefon supaya boleh dibuka tanpa internet. Tukar nombor versi setiap kali index.html diubah.
-const V = 'mtima-v10';
+const V = 'mtima-v11';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V)
   .then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
